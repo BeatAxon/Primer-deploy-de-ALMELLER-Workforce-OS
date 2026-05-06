@@ -1,0 +1,296 @@
+/* =============================================================
+   ALMELLER Workforce OS — Design Tokens
+   Colors & Typography
+   ============================================================= */
+
+/* --- Typography ---------------------------------------------- */
+/* Inter for both headings and body — a single, premium, highly
+   legible corporate sans. Tight tracking + heavier weights create
+   display hierarchy without a second family.
+   Substitution note: no custom font files were provided by the brand.
+   Inter is served from Google Fonts as the closest premium match.   */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  /* =========================================================
+     COLORS — Brand
+     ========================================================= */
+  /* Primary navy, sampled from the logo wordmark */
+  --brand-navy-900: #0B1634;   /* deepest — backgrounds, dark surfaces */
+  --brand-navy-800: #122146;   /* sidebar / nav */
+  --brand-navy-700: #1B2E5E;   /* hover on navy */
+  --brand-navy-600: #28386E;   /* logo core navy (primary) */
+  --brand-navy-500: #3A4E8A;   /* links, active */
+  --brand-navy-400: #6C7BAA;   /* muted brand */
+  --brand-navy-300: #A9B2CC;
+  --brand-navy-200: #D5DAE6;
+  --brand-navy-100: #EAECF3;
+  --brand-navy-50:  #F4F6FB;
+
+  /* Accent gold — used sparingly (status, badges, emphasis)  */
+  --brand-gold-700: #A67A00;
+  --brand-gold-600: #D9A400;
+  --brand-gold-500: #FFC000;   /* brand accent (user-confirmed) */
+  --brand-gold-400: #FFD34D;
+  --brand-gold-300: #FFE487;
+  --brand-gold-100: #FFF3C2;
+  --brand-gold-50:  #FFFAE0;
+
+  /* Electric blue — interactive / data-viz highlight */
+  --brand-blue-700: #0B57C4;
+  --brand-blue-600: #1A6FE0;
+  --brand-blue-500: #2E86FF;   /* links, focus, primary CTA alt */
+  --brand-blue-400: #69A6FF;
+  --brand-blue-200: #C7DCFD;
+  --brand-blue-50:  #EAF2FF;
+
+  /* =========================================================
+     COLORS — Neutrals (corporate, slightly cool)
+     ========================================================= */
+  --neutral-0:   #FFFFFF;
+  --neutral-25:  #FBFCFD;
+  --neutral-50:  #F6F8FA;
+  --neutral-100: #EEF1F5;
+  --neutral-200: #E2E7EE;
+  --neutral-300: #CBD2DD;
+  --neutral-400: #9CA6B6;
+  --neutral-500: #6B7588;
+  --neutral-600: #4A5467;
+  --neutral-700: #323B4D;
+  --neutral-800: #1F2636;
+  --neutral-900: #0F1524;
+
+  /* =========================================================
+     COLORS — Semantic (status)
+     ========================================================= */
+  --success-700: #037A47;
+  --success-500: #12B76A;
+  --success-100: #D1FADF;
+  --success-50:  #ECFDF3;
+
+  --warning-700: #B54708;
+  --warning-500: #F79009;
+  --warning-100: #FEF0C7;
+  --warning-50:  #FFFAEB;
+
+  --danger-700:  #B42318;
+  --danger-500:  #F04438;
+  --danger-100:  #FEE4E2;
+  --danger-50:   #FEF3F2;
+
+  --info-700:    #0E6DBE;
+  --info-500:    --brand-blue-500;
+  --info-100:    #D6E8FF;
+  --info-50:     #EAF2FF;
+
+  /* =========================================================
+     SEMANTIC — Surface / Foreground
+     ========================================================= */
+  --bg-app:        var(--neutral-50);    /* app shell */
+  --bg-surface:    var(--neutral-0);     /* cards */
+  --bg-subtle:     var(--neutral-100);   /* secondary surfaces, rails */
+  --bg-sunken:     var(--neutral-25);    /* wells, table rows hover */
+  --bg-inverse:    var(--brand-navy-900);
+  --bg-nav:        var(--brand-navy-800);
+
+  --fg-default:    var(--neutral-900);   /* primary text */
+  --fg-muted:      var(--neutral-600);   /* secondary text */
+  --fg-subtle:     var(--neutral-500);   /* tertiary / meta */
+  --fg-disabled:   var(--neutral-400);
+  --fg-inverse:    var(--neutral-0);
+  --fg-brand:      var(--brand-navy-600);
+  --fg-link:       var(--brand-blue-600);
+  --fg-link-hover: var(--brand-blue-700);
+
+  --border-default: var(--neutral-200);
+  --border-strong:  var(--neutral-300);
+  --border-subtle:  var(--neutral-100);
+  --border-brand:   var(--brand-navy-600);
+  --border-focus:   var(--brand-blue-500);
+
+  /* =========================================================
+     TYPOGRAPHY
+     ========================================================= */
+  --font-sans:    'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  --font-display: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  --font-mono:    'JetBrains Mono', ui-monospace, 'SF Mono', Consolas, monospace;
+
+  /* Scale — tuned for executive dashboards (compact, confident) */
+  --fs-12: 0.75rem;     /* micro labels, table meta      */
+  --fs-13: 0.8125rem;   /* table cell, chip              */
+  --fs-14: 0.875rem;    /* body-sm, form helper          */
+  --fs-15: 0.9375rem;   /* body default                  */
+  --fs-16: 1rem;        /* emphasized body               */
+  --fs-18: 1.125rem;    /* h5 / card title               */
+  --fs-20: 1.25rem;     /* h4                            */
+  --fs-24: 1.5rem;      /* h3 / section title            */
+  --fs-30: 1.875rem;    /* h2                            */
+  --fs-36: 2.25rem;     /* h1                            */
+  --fs-48: 3rem;        /* display                       */
+
+  --fw-regular: 400;
+  --fw-medium:  500;
+  --fw-semi:    600;
+  --fw-bold:    700;
+  --fw-black:   800;
+
+  --lh-tight:   1.15;
+  --lh-snug:    1.3;
+  --lh-normal:  1.5;
+  --lh-loose:   1.7;
+
+  --tracking-tight:  -0.02em;
+  --tracking-snug:   -0.01em;
+  --tracking-normal: 0;
+  --tracking-wide:   0.02em;
+  --tracking-caps:   0.08em;
+
+  /* =========================================================
+     SPACING — 4px base
+     ========================================================= */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+
+  /* =========================================================
+     RADII
+     ========================================================= */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;    /* default — buttons, fields */
+  --radius-lg: 12px;   /* cards */
+  --radius-xl: 16px;   /* hero panels */
+  --radius-2xl: 20px;
+  --radius-pill: 999px;
+
+  /* =========================================================
+     ELEVATION — discreet, corporate
+     ========================================================= */
+  --shadow-xs: 0 1px 2px rgba(15, 28, 63, 0.06);
+  --shadow-sm: 0 1px 2px rgba(15, 28, 63, 0.06), 0 1px 3px rgba(15, 28, 63, 0.08);
+  --shadow-md: 0 4px 8px -2px rgba(15, 28, 63, 0.08), 0 2px 4px -2px rgba(15, 28, 63, 0.05);
+  --shadow-lg: 0 12px 24px -6px rgba(15, 28, 63, 0.10), 0 4px 8px -4px rgba(15, 28, 63, 0.06);
+  --shadow-xl: 0 24px 48px -12px rgba(15, 28, 63, 0.18);
+  --shadow-focus: 0 0 0 4px rgba(46, 134, 255, 0.18);
+  --shadow-inset: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+
+  /* =========================================================
+     MOTION
+     ========================================================= */
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 120ms;
+  --dur-base: 200ms;
+  --dur-slow: 320ms;
+}
+
+/* =============================================================
+   SEMANTIC TYPE CLASSES
+   ============================================================= */
+.t-display {
+  font-family: var(--font-display);
+  font-size: var(--fs-48);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--tracking-tight);
+  color: var(--fg-default);
+}
+.t-h1 {
+  font-family: var(--font-display);
+  font-size: var(--fs-36);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--tracking-tight);
+  color: var(--fg-default);
+}
+.t-h2 {
+  font-family: var(--font-display);
+  font-size: var(--fs-30);
+  font-weight: var(--fw-semi);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--tracking-snug);
+  color: var(--fg-default);
+}
+.t-h3 {
+  font-family: var(--font-display);
+  font-size: var(--fs-24);
+  font-weight: var(--fw-semi);
+  line-height: var(--lh-snug);
+  color: var(--fg-default);
+}
+.t-h4 {
+  font-family: var(--font-display);
+  font-size: var(--fs-20);
+  font-weight: var(--fw-semi);
+  line-height: var(--lh-snug);
+  color: var(--fg-default);
+}
+.t-h5 {
+  font-family: var(--font-sans);
+  font-size: var(--fs-18);
+  font-weight: var(--fw-semi);
+  line-height: var(--lh-snug);
+  color: var(--fg-default);
+}
+.t-body {
+  font-family: var(--font-sans);
+  font-size: var(--fs-15);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-normal);
+  color: var(--fg-default);
+}
+.t-body-sm {
+  font-family: var(--font-sans);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-regular);
+  line-height: var(--lh-normal);
+  color: var(--fg-muted);
+}
+.t-meta {
+  font-family: var(--font-sans);
+  font-size: var(--fs-13);
+  font-weight: var(--fw-medium);
+  color: var(--fg-subtle);
+}
+.t-eyebrow {
+  font-family: var(--font-sans);
+  font-size: var(--fs-12);
+  font-weight: var(--fw-semi);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--fg-muted);
+}
+.t-kpi {
+  font-family: var(--font-display);
+  font-size: var(--fs-36);
+  font-weight: var(--fw-bold);
+  line-height: 1;
+  letter-spacing: var(--tracking-tight);
+  color: var(--fg-default);
+  font-variant-numeric: tabular-nums;
+}
+.t-mono {
+  font-family: var(--font-mono);
+  font-size: var(--fs-13);
+  color: var(--fg-muted);
+}
+
+/* =============================================================
+   BASE RESET (opinionated, light)
+   ============================================================= */
+html, body {
+  font-family: var(--font-sans);
+  font-size: var(--fs-15);
+  color: var(--fg-default);
+  background: var(--bg-app);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}

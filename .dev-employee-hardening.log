@@ -1,0 +1,11 @@
+
+> temp_next@0.1.0 dev
+> node scripts/dev-server.mjs
+
+No se pudo iniciar el servidor de desarrollo. Error: An IO error occurred while attempting to create and acquire the lockfile
+    at ignore-listed frames {
+  [cause]: Error: Acceso denegado. (os error 5)
+      at ignore-listed frames {
+    code: 'GenericFailure'
+  }
+}

@@ -1,0 +1,7 @@
+
+> temp_next@0.1.0 dev
+> node scripts/dev-server.mjs
+
+> ALMELLER Workforce OS listo en http://0.0.0.0:3000 (custom dev server)
+Ôùï Compiling /overview ...
+ GET /overview 200 in 8.6s (next.js: 8.0s, proxy.ts: 236ms, application-code: 389ms)

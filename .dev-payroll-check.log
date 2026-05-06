@@ -1,0 +1,11 @@
+
+> temp_next@0.1.0 dev
+> node scripts/dev-server.mjs
+
+No se pudo iniciar el servidor de desarrollo. Error: EPERM: operation not permitted, unlink 'C:\dev\almeller-workforce-os\.next\dev\build-manifest.json'
+    at ignore-listed frames {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'unlink',
+  path: 'C:\\dev\\almeller-workforce-os\\.next\\dev\\build-manifest.json'
+}
